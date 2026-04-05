@@ -1,8 +1,8 @@
 /**
  * @type {import('next').NextConfig}
  */
-
 const config = {
+  output: 'standalone',
   async rewrites() {
     return [
       {
@@ -12,5 +12,4 @@ const config = {
     ]
   },
 }
-
 module.exports = config
