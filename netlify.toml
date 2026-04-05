@@ -1,5 +1,5 @@
 [build]
-  command = "pnpm install && pnpm --filter @tinacms/scripts build && pnpm -w -r build && pnpm --filter ./examples/basic-iframe run tinacms build --skip-cloud-checks && pnpm --filter ./examples/basic-iframe build"
+  command = "pnpm install && pnpm --filter @tinacms/scripts build && pnpm -w -r build && pnpm --filter ./examples/basic-iframe run tinacms -- build --skip-cloud-checks && pnpm --filter ./examples/basic-iframe build"
   publish = "examples/basic-iframe/.next"
 
 [[plugins]]
